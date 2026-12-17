@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "polsed_version": "0.2.0",
+  "run": {
+    "id": "YYYY-MM-DDTHHMMZ",
+    "mode": "improve",
+    "project": "PROJECT_NAME",
+    "scope": [],
+    "started_at": "",
+    "completed_at": "",
+    "environment": {
+      "framework": "",
+      "browser_tooling": "",
+      "test_commands": [],
+      "limitations": []
+    },
+    "summary": {
+      "findings_total": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "tasks_total": 0,
+      "tasks_done": 0,
+      "tasks_blocked": 0,
+      "tasks_deferred": 0
+    },
+    "next_recommended_action": ""
+  },
+  "findings": [
+    {
+      "id": "POL-001",
+      "title": "Example finding",
+      "description": "",
+      "severity": "high",
+      "evidence_type": "observed",
+      "confidence": "high",
+      "location": { "route": "/", "component": "", "file": "", "viewport": "" },
+      "evidence": "",
+      "impact": "",
+      "recommendation": "",
+      "acceptance_criteria": [],
+      "verification_method": "",
+      "status": "open",
+      "task_id": "TASK-001",
+      "dependencies": [],
+      "risk": "low"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "title": "Example implementation task",
+      "finding_ids": ["POL-001"],
+      "priority": "P1",
+      "status": "ready",
+      "target": [],
+      "action": "",
+      "preserve": [],
+      "acceptance_criteria": [],
+      "verification": "",
+      "dependencies": [],
+      "blocker_or_reason": ""
+    }
+  ]
+}
